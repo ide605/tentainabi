@@ -1,0 +1,8 @@
+{
+  "name": "天体ナビゲーター",
+  "description": "スマホを空にかざして、デバイスの向き、位置情報、Gemini APIを使って、星座や星をリアルタイムで発見しましょう。",
+  "requestFramePermissions": [
+    "camera",
+    "geolocation"
+  ]
+}
